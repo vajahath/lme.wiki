@@ -1,14 +1,16 @@
-## You can add your own color scheme to your project and make it unique!
+## You can add your own color scheme to your project and make it unique! Oh yes!
 It's simple. Here's how:
 
  1. Go to your application root directory
  2. Create an `lmeconfig.json` file there with the following content.
  3. Restart your application.
 
-### Content of `lmeconfig.json`
+## Content of `lmeconfig.json`
 Basically, this file describes your configurations that the `lme` should follow. If no such valid files are found at the application root, it will follow the default configurations.
 
-Below is an example `lmeconfig.json`:
+Below are examples for `lmeconfig.json` files:
+
+#### Changing Text Color
 ```json
 {
 	"colors": {
@@ -19,13 +21,23 @@ Below is an example `lmeconfig.json`:
 	}
 }
 ```
-This configuration will overwrite the default configurations.
-So,
 
- - when you use `lme.d("hi")` next time, it will be in **red**.
- - when you use `lme.e("hi")` next time, text-color will be **cyan** and background-color will be **red**.
- - the changes will also be reflected in corresponding line functions. In this case, `lme.line()`,  `lme.dline()`, `lme.eline()`.
- - Nothing else will be changed.
+#### Changing Line Color
+```json
+{
+	"colors":{
+		"lines": {
+			"default": ["bgWhite", "blue"],
+			"success": ["bold", "red"],
+		}
+	}
+}
+
+```
+[combined view](#default-configurations)
+
+These configurations will overwrite the default configurations.
+
 
 ### Possible values in `lmeconfig.json`
 
@@ -67,6 +79,14 @@ Below is the list of all properties and its jobs that the `lmeconfig.json` file 
 | `colors.logs.highlight`  | styles `lme.h()` |
 | `colors.logs.info`       | styles `lme.i()` |
 | `colors.logs.trace`      | styles `lme.t()` |
+| `colors.lines.default`    | styles `lme.dline()` |
+| `colors.lines.success`    | styles `lme.sline()` |
+| `colors.lines.error`      | styles `lme.eline()` |
+| `colors.lines.warning`    | styles `lme.wline()` |
+| `colors.lines.highlight`  | styles `lme.hline()` |
+| `colors.lines.info`       | styles `lme.iline()` |
+| `colors.lines.trace`      | styles `lme.tline()` |
+
 
 ### Default configurations
 You can find default configurations in
@@ -80,6 +100,15 @@ here is an example:
 {
 	"colors": {
 		"logs": {
+			"default": ["white"],
+			"success": ["bold", "green"],
+			"warning": ["bgYellow", "black"],
+			"error": ["bgRed", "white"],
+			"highlight": ["bgCyan", "black"],
+			"info": ["bold", "cyan"],
+			"trace": ["green"]
+		},
+    "lines": {
 			"default": ["white"],
 			"success": ["bold", "green"],
 			"warning": ["bgYellow", "black"],
