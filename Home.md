@@ -13,10 +13,12 @@ You don't have to write the 13 char long `console.log()` anymore. Try:
 lme.d("hello world");
 ```
 
-> **v1.5** is out. **What's new?** (all are optional)<br>
->  **-** Set environment variable to adjust level of logging.<br>
->  **-** Define your own color schemes for lines <br>
->  **-** Define your own color schemes for texts <br>
+:dizzy: _This package is built from ground up with simplicity in mind. Best configuration ships with this package. i.e, You don't have to configure anything extra to start using this package. But if you need something unique, or if color of your terminal background contradicts with this package's colors (causing accessibility issues), or if you are a kind of unicorn, you have wonderful options to adjust them here_
+
+> **v1.5** is out. **What's new?**<br>
+>  **-** Set environment variable to [adjust level of logging](https://github.com/vajahath/lme/wiki/Adjust-Logging-Level).<br>
+>  **-** Define your own [color schemes for lines](https://github.com/vajahath/lme/wiki/Custom-Color-Schemes) <br>
+>  **-** Define your own [color schemes for texts](https://github.com/vajahath/lme/wiki/Custom-Color-Schemes) <br>
 >  **-** Multiple argumnets support: _`lme.s("hi", "hello")`_ <br>
 >  **-** Stability and performance improvements.
 
@@ -24,20 +26,22 @@ lme.d("hello world");
 - Clean and semantically focused.
 - Consistent design for errors, warnings, successes etc.
 - Simpler to use than `console.log()` or even `console.log(chalk.red("hi"));`
-- **Draw lines** with just a single function, `lme.line()`.
+- **[Draw lines](https://github.com/vajahath/lme/wiki/Home#drawing-lines-with-lmeline)** with just a single function, `lme.line()`.
 - Automatically expands `objects` and `arrays`. So that, you don't have to use `JSON.stringify()` anymore.
-- **Define your own color schemes** with `lmeconfig.json` file.
+- **[Define your own color schemes](https://github.com/vajahath/lme/wiki/Custom-Color-Schemes)** with `lmeconfig.json` file.
+- [Set environment variables to adjust logging level](https://github.com/vajahath/lme/wiki/Adjust-Logging-Level).
 - Actively maintained.
+
+
+![](https://raw.githubusercontent.com/vajahath/lme/stable/media/windows-object.png)
+![](https://raw.githubusercontent.com/vajahath/lme/stable/media/windows-string.png)
+![](https://raw.githubusercontent.com/vajahath/lme/stable/media/windows-line.png)
 
 ## Install / Update
 
 ```bash
 npm install --save lme
 ```
-
-![](https://raw.githubusercontent.com/vajahath/lme/stable/media/windows-object.png)
-![](https://raw.githubusercontent.com/vajahath/lme/stable/media/windows-string.png)
-![](https://raw.githubusercontent.com/vajahath/lme/stable/media/windows-line.png)
 
 ## Usage
 
