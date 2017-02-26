@@ -63,6 +63,8 @@ lme.line() // used to draw lines
 lme.eline() // used to draw lines in error theme.
 lme.sline() // used to draw lines in success theme.
 ```
+> **Pro Tip:** Use `lme` in every file without requiring it in each file by defining it globally.<br>
+> [Wait, what?! Show me how!](#)
 
 # APIs
 
