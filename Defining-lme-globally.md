@@ -42,3 +42,5 @@ and run
 ```
 $ node app.js
 ```
+### Am I polluting the namespace?
+Strictly speaking, you are polluting the global namespace. But it can also be seen in a way that you are harnessing a JavaScript feature.
