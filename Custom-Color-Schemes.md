@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/vajahath/lme/master/media/banner.png)
+![](https://raw.githubusercontent.com/vajahath/lme/master/media/banner.jpg)
 
 ## You can add your own color scheme to your project and make it unique! Oh yes!
 It's simple. Here's how:
