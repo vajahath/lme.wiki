@@ -3,7 +3,7 @@
 [![Build Status](https://travis-ci.org/vajahath/lme.svg?branch=master)](https://travis-ci.org/vajahath/lme)
 [![Known Vulnerabilities](https://snyk.io/test/npm/lme/badge.svg)](https://snyk.io/test/npm/lme)
 
-![](https://raw.githubusercontent.com/vajahath/lme/stable/media/logo.png)
+![](https://raw.githubusercontent.com/vajahath/lme/master/media/logo.png)
 
 **`console.log`ging done right, beautifully.**
 
