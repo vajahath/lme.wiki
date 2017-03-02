@@ -19,4 +19,4 @@ The values you can set are below in order of importance:
 1. highlight
 1. default
 
-This means that if there are too many logs being displayed when LOG_LEVEL is set to `info`, you can set it to `error` to only display logs of levels `error`, `highlight` and `default`.
+This means that if there are too many logs being displayed when `LOG_LEVEL` is set to `info`, you can set it to `error` to only display logs of levels `error`, `highlight` and `default`.
