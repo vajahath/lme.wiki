@@ -9,7 +9,7 @@
 
 You can specify which level you would like to set the volume dial at by setting the `LOG_LEVEL` environment variable to one of many values.
 
-The values you can set are below in order of importance:
+The values you can set are specified below in order of importance:
 
 1. trace
 1. info
