@@ -1,10 +1,11 @@
+> Not officially recommended.
 ## Why should I care about this?
-Noramlly, if you want to use `lme` in a file, you have to first `require` it in the top of the same file.
+Normally, if you want to use `lme` in a file, you have to first `require` it in the top of the same file.
 ```js
-const lme = reqire('lme');
+const lme = require('lme');
 ...
 ```
-But we don't have to `require(console);` to use `console.log` in any file. To get a similar experience with `lme`, you can define it globally. (am I polluting the namespace?)
+But we don't have to `require(console);` to use `console.log` in any file. To get a similar experience with `lme`, you can define it globally. ([am I polluting the namespace?](#am-i-polluting-the-namespace))
 
 # How?
 Define `lme` by `require`ing it at the top of the very first file in which node starts execution.
